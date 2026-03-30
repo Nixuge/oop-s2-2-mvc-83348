@@ -3,5 +3,5 @@ dotnet ef migrations add InitialCreate
 dotnet ef database update
 
 Admin access:
-email: admin@nixuge.me
+emails: admin@nixuge.me, inspector@nixuge.me, viewer@nixuge.me
 pass: Securite2026!
