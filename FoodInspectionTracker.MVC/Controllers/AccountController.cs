@@ -1,6 +1,6 @@
 namespace FoodInspectionTracker.MVC.Controllers;
 
-using CommunityLibraryDesk.MVC.Models;
+using FoodInspectionTracker.MVC.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 

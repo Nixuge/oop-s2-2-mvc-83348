@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace CommunityLibraryDesk.MVC.Models;
+namespace FoodInspectionTracker.MVC.Models;
 
 public class LoginViewModel
 {
