@@ -20,7 +20,7 @@ permissions:
 env:
   DOTNET_VERSION: "8.0.x"
   # Point this to your xUnit test project (csproj). Adjust as needed. Minor change
-  TEST_PROJECT: "CommunityLibraryDesk.Tests/CommunityLibraryDesk.Tests.csproj"
+  TEST_PROJECT: "FoodInspectionTracker.Tests/FoodInspectionTracker.Tests.csproj"
 
 jobs:
   build-and-test:
