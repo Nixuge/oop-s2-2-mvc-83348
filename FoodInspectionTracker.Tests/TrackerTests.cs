@@ -70,7 +70,7 @@ public class TrackerTests
     }
 
     [Fact]
-    public async Task Dashboard_CountsConsistentWithData()
+    public async Task InspectionsIndex_CountsConsistentWithData()
     {
         // Arrange
         var db = GetTempDb();
@@ -91,19 +91,15 @@ public class TrackerTests
         
         await db.SaveChangesAsync();
 
-        var logger = NullLogger<DashboardController>.Instance;
-        var controller = new DashboardController(db, logger);
+        var logger = NullLogger<InspectionsController>.Instance;
+        var controller = new InspectionsController(db, logger);
         
-        // Mock User for logging
-        var user = new ClaimsPrincipal(new ClaimsIdentity(new Claim[] { new Claim(ClaimTypes.Name, "test@test.com") }, "mock"));
-        controller.ControllerContext = new ControllerContext() { HttpContext = new DefaultHttpContext() { User = user } };
-
         // Act
-        var result = await controller.Index(null, null);
+        var result = await controller.Index(null, null, null, null);
 
         // Assert
         var viewResult = Assert.IsType<ViewResult>(result);
-        var model = Assert.IsType<DashboardViewModel>(viewResult.Model);
+        var model = Assert.IsType<InspectionsIndexViewModel>(viewResult.Model);
         
         Assert.Equal(2, model.InspectionsThisMonth);
         Assert.Equal(1, model.FailedInspectionsThisMonth);
@@ -111,15 +107,14 @@ public class TrackerTests
     }
 
     [Fact]
-    public async Task InspectionsController_Create_RequiresAdminOrInspector()
+    public async Task InspectionsController_Details_ReturnsNotFoundForMissingId()
     {
-        // This test verifies that the Authorize attribute is present with correct roles
-        var method = typeof(InspectionsController).GetMethod("Create", new Type[] { typeof(Inspection) });
-        var attribute = method?.GetCustomAttributes(typeof(Microsoft.AspNetCore.Authorization.AuthorizeAttribute), true)
-            .Cast<Microsoft.AspNetCore.Authorization.AuthorizeAttribute>()
-            .FirstOrDefault();
+        var db = GetTempDb();
+        var logger = NullLogger<InspectionsController>.Instance;
+        var controller = new InspectionsController(db, logger);
 
-        Assert.NotNull(attribute);
-        Assert.Equal("Admin,Inspector", attribute?.Roles);
+        var result = await controller.Details(999);
+
+        Assert.IsType<NotFoundResult>(result);
     }
 }

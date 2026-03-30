@@ -42,7 +42,7 @@
                         </div>
 
                         <div class="d-flex justify-content-between pt-3 border-top">
-                            <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+                            <a asp-controller="Inspections" asp-action="Details" asp-route-id="@Model.InspectionId" class="btn btn-outline-secondary">Cancel</a>
                             <button type="submit" class="btn btn-primary px-4">Save Changes</button>
                         </div>
                     </form>
