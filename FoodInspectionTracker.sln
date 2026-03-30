@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FoodInspectionTracker.MVC", "FoodInspectionTracker.MVC\FoodInspectionTracker.MVC.csproj", "{F1094B75-63BE-4024-BAAB-828B02FEDB39}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FoodInspectionTracker.Domain", "FoodInspectionTracker.Domain\FoodInspectionTracker.Domain.csproj", "{121083FB-EEAC-4F92-AC40-F21FEF95C231}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FoodInspectionTracker.Tests", "FoodInspectionTracker.Tests\FoodInspectionTracker.Tests.csproj", "{011866A1-808D-49B6-B764-3B81CC3C24D1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F1094B75-63BE-4024-BAAB-828B02FEDB39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1094B75-63BE-4024-BAAB-828B02FEDB39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1094B75-63BE-4024-BAAB-828B02FEDB39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1094B75-63BE-4024-BAAB-828B02FEDB39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{121083FB-EEAC-4F92-AC40-F21FEF95C231}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{121083FB-EEAC-4F92-AC40-F21FEF95C231}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{121083FB-EEAC-4F92-AC40-F21FEF95C231}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{121083FB-EEAC-4F92-AC40-F21FEF95C231}.Release|Any CPU.Build.0 = Release|Any CPU
+		{011866A1-808D-49B6-B764-3B81CC3C24D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{011866A1-808D-49B6-B764-3B81CC3C24D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{011866A1-808D-49B6-B764-3B81CC3C24D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{011866A1-808D-49B6-B764-3B81CC3C24D1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

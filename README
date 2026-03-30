@@ -1,0 +1,7 @@
+DB Setup:
+dotnet ef migrations add InitialCreate
+dotnet ef database update
+
+Admin access:
+email: admin@nixuge.me
+pass: Securite2026!

@@ -1,0 +1,608 @@
+2026-03-30 10:02:49.389 +01:00 [INF] User profile is available. Using '/Users/nixuge/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-03-30 10:02:50.045 +01:00 [INF] Executed DbCommand (8ms) [Parameters=[@__normalizedName_0='?' (Size = 5)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2026-03-30 10:02:50.082 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedName_0='?' (Size = 9)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2026-03-30 10:02:50.082 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedName_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2026-03-30 10:02:50.091 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-03-30 10:02:50.109 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 19)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-03-30 10:02:50.110 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 16)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-03-30 10:02:50.117 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Premises" AS "p")
+2026-03-30 10:02:50.120 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Inspections" AS "i")
+2026-03-30 10:02:50.121 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "FollowUps" AS "f")
+2026-03-30 10:02:50.182 +01:00 [INF] Now listening on: http://localhost:5121
+2026-03-30 10:02:50.183 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-30 10:02:50.184 +01:00 [INF] Hosting environment: Development
+2026-03-30 10:02:50.184 +01:00 [INF] Content root path: /Users/nixuge/aa/oop-s2-2-mvc-83348/FoodInspectionTracker.MVC
+2026-03-30 10:02:50.781 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:02:50.784 +01:00 [WRN] Failed to determine the https port for redirect.
+2026-03-30 10:02:50.800 +01:00 [INF] Identity.Application was not authenticated. Failure message: Unprotect ticket failed
+2026-03-30 10:02:50.803 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-30 10:02:50.804 +01:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-03-30 10:02:50.806 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 302 0 null 25.8526ms
+2026-03-30 10:02:50.811 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - null null
+2026-03-30 10:02:50.816 +01:00 [INF] Identity.Application was not authenticated. Failure message: Unprotect ticket failed
+2026-03-30 10:02:50.818 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:02:50.830 +01:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:02:50.842 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:02:50.845 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.3089ms.
+2026-03-30 10:02:50.852 +01:00 [INF] Executing ViewResult, running view Login.
+2026-03-30 10:02:50.948 +01:00 [INF] Executed ViewResult - view Login executed in 94.9367ms.
+2026-03-30 10:02:50.949 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) in 118.2209ms
+2026-03-30 10:02:50.949 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:02:50.952 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 140.5523ms
+2026-03-30 10:02:50.988 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-03-30 10:02:50.989 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/css/site.css?v=r22M7xOahcMheWCkoVof2Nt7pQmj7mMSFKTei-SfmQ0 - null null
+2026-03-30 10:02:50.989 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:02:50.992 +01:00 [INF] Identity.Application was not authenticated. Failure message: Unprotect ticket failed
+2026-03-30 10:02:50.992 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 2.6605ms
+2026-03-30 10:02:50.992 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:02:50.993 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/js/site.js?v=y_Ngd8W21UpuCUhEqGbUKDEqFnNfTjAfb24GhJJGUyM - null null
+2026-03-30 10:02:50.993 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-03-30 10:02:50.992 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/lib/jquery/dist/jquery.min.js - null null
+2026-03-30 10:02:51.002 +01:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: '/Users/nixuge/aa/oop-s2-2-mvc-83348/FoodInspectionTracker.MVC/wwwroot/css/site.css'
+2026-03-30 10:02:51.002 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/css/site.css?v=r22M7xOahcMheWCkoVof2Nt7pQmj7mMSFKTei-SfmQ0 - 200 341 text/css 13.718ms
+2026-03-30 10:02:51.004 +01:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: '/Users/nixuge/aa/oop-s2-2-mvc-83348/FoodInspectionTracker.MVC/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css'
+2026-03-30 10:02:51.004 +01:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: '/Users/nixuge/aa/oop-s2-2-mvc-83348/FoodInspectionTracker.MVC/wwwroot/js/site.js'
+2026-03-30 10:02:51.006 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/js/site.js?v=y_Ngd8W21UpuCUhEqGbUKDEqFnNfTjAfb24GhJJGUyM - 200 227 text/javascript 13.1205ms
+2026-03-30 10:02:51.004 +01:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: '/Users/nixuge/aa/oop-s2-2-mvc-83348/FoodInspectionTracker.MVC/wwwroot/lib/jquery/dist/jquery.min.js'
+2026-03-30 10:02:51.006 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 17.6872ms
+2026-03-30 10:02:51.002 +01:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: '/Users/nixuge/aa/oop-s2-2-mvc-83348/FoodInspectionTracker.MVC/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js'
+2026-03-30 10:02:51.007 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 14.5354ms
+2026-03-30 10:02:51.008 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 14.5969ms
+2026-03-30 10:02:51.136 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/apple-touch-icon-precomposed.png - null null
+2026-03-30 10:02:51.137 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/apple-touch-icon-precomposed.png - 404 0 null 0.8569ms
+2026-03-30 10:02:51.137 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/apple-touch-icon-precomposed.png, Response status code: 404
+2026-03-30 10:02:51.138 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/favicon.ico - null null
+2026-03-30 10:02:51.138 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/apple-touch-icon-precomposed.png - null null
+2026-03-30 10:02:51.139 +01:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: '/Users/nixuge/aa/oop-s2-2-mvc-83348/FoodInspectionTracker.MVC/wwwroot/favicon.ico'
+2026-03-30 10:02:51.139 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/apple-touch-icon-precomposed.png - 404 0 null 0.7093ms
+2026-03-30 10:02:51.139 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/favicon.ico - 200 5430 image/x-icon 1.6459ms
+2026-03-30 10:02:51.140 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/apple-touch-icon.png - null null
+2026-03-30 10:02:51.140 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/favicon.ico - null null
+2026-03-30 10:02:51.140 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/apple-touch-icon-precomposed.png, Response status code: 404
+2026-03-30 10:02:51.140 +01:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: '/Users/nixuge/aa/oop-s2-2-mvc-83348/FoodInspectionTracker.MVC/wwwroot/favicon.ico'
+2026-03-30 10:02:51.141 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/favicon.ico - 200 5430 image/x-icon 0.534ms
+2026-03-30 10:02:51.140 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/apple-touch-icon.png - 404 0 null 0.9532ms
+2026-03-30 10:02:51.141 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/apple-touch-icon.png, Response status code: 404
+2026-03-30 10:02:51.141 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/apple-touch-icon.png - null null
+2026-03-30 10:02:51.141 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/apple-touch-icon.png - 404 0 null 0.2294ms
+2026-03-30 10:02:51.142 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/apple-touch-icon.png, Response status code: 404
+2026-03-30 10:02:51.142 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/favicon.ico - null null
+2026-03-30 10:02:51.143 +01:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: '/Users/nixuge/aa/oop-s2-2-mvc-83348/FoodInspectionTracker.MVC/wwwroot/favicon.ico'
+2026-03-30 10:02:51.143 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/favicon.ico - 200 5430 image/x-icon 0.5579ms
+2026-03-30 10:03:00.569 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5121/Account/Login?returnurl=%2F - application/x-www-form-urlencoded 231
+2026-03-30 10:03:00.571 +01:00 [INF] Identity.Application was not authenticated. Failure message: Unprotect ticket failed
+2026-03-30 10:03:00.572 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:00.576 +01:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CommunityLibraryDesk.MVC.Models.LoginViewModel, System.String) on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:00.589 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:00.620 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2026-03-30 10:03:00.698 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__user_Id_0='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ClaimType", "a"."ClaimValue", "a"."UserId"
+FROM "AspNetUserClaims" AS "a"
+WHERE "a"."UserId" = @__user_Id_0
+2026-03-30 10:03:00.712 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a0"."Name"
+FROM "AspNetUserRoles" AS "a"
+INNER JOIN "AspNetRoles" AS "a0" ON "a"."RoleId" = "a0"."Id"
+WHERE "a"."UserId" = @__userId_0
+2026-03-30 10:03:00.714 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedName_0='?' (Size = 5)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2026-03-30 10:03:00.718 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__role_Id_0='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."ClaimType", "a"."ClaimValue"
+FROM "AspNetRoleClaims" AS "a"
+WHERE "a"."RoleId" = @__role_Id_0
+2026-03-30 10:03:00.721 +01:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2026-03-30 10:03:00.722 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.RedirectResult in 132.1212ms.
+2026-03-30 10:03:00.722 +01:00 [INF] Executing RedirectResult, redirecting to /.
+2026-03-30 10:03:00.722 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) in 145.9598ms
+2026-03-30 10:03:00.722 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:00.724 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5121/Account/Login?returnurl=%2F - 302 0 null 154.6652ms
+2026-03-30 10:03:00.776 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:00.779 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:00.781 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:00.782 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:00.829 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:00.863 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 81.514ms.
+2026-03-30 10:03:00.864 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:00.888 +01:00 [INF] Executed ViewResult - view Index executed in 24.1195ms.
+2026-03-30 10:03:00.888 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 106.844ms
+2026-03-30 10:03:00.888 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:00.888 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 112.2268ms
+2026-03-30 10:03:00.896 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:00.898 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 1.6363ms
+2026-03-30 10:03:00.899 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:02.235 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/FollowUps - null null
+2026-03-30 10:03:02.249 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:02.252 +01:00 [INF] Route matched with {action = "Index", controller = "FollowUps"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String) on controller FoodInspectionTracker.MVC.Controllers.FollowUpsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:02.253 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:02.270 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "f"."Id", "f"."ClosedDate", "f"."DueDate", "f"."InspectionId", "f"."Status", "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "FollowUps" AS "f"
+INNER JOIN "Inspections" AS "i" ON "f"."InspectionId" = "i"."Id"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "f"."DueDate"
+2026-03-30 10:03:02.282 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 29.4035ms.
+2026-03-30 10:03:02.283 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:02.292 +01:00 [INF] Executed ViewResult - view Index executed in 9.7733ms.
+2026-03-30 10:03:02.292 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC) in 40.1291ms
+2026-03-30 10:03:02.292 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:02.293 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/FollowUps - 200 null text/html; charset=utf-8 57.9239ms
+2026-03-30 10:03:02.302 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:02.303 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 1.5459ms
+2026-03-30 10:03:02.304 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:02.861 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:02.862 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:02.862 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:02.862 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:02.863 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:02.864 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.7773ms.
+2026-03-30 10:03:02.864 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:02.866 +01:00 [INF] Executed ViewResult - view Index executed in 1.6945ms.
+2026-03-30 10:03:02.866 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 4.0899ms
+2026-03-30 10:03:02.866 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:02.866 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 5.0854ms
+2026-03-30 10:03:02.875 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:02.875 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.7624ms
+2026-03-30 10:03:02.876 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:03.207 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/FollowUps - null null
+2026-03-30 10:03:03.208 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:03.208 +01:00 [INF] Route matched with {action = "Index", controller = "FollowUps"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String) on controller FoodInspectionTracker.MVC.Controllers.FollowUpsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:03.208 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:03.209 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "f"."Id", "f"."ClosedDate", "f"."DueDate", "f"."InspectionId", "f"."Status", "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "FollowUps" AS "f"
+INNER JOIN "Inspections" AS "i" ON "f"."InspectionId" = "i"."Id"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "f"."DueDate"
+2026-03-30 10:03:03.210 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.7197ms.
+2026-03-30 10:03:03.210 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:03.211 +01:00 [INF] Executed ViewResult - view Index executed in 0.9704ms.
+2026-03-30 10:03:03.211 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC) in 3.325ms
+2026-03-30 10:03:03.211 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.FollowUpsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:03.211 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/FollowUps - 200 null text/html; charset=utf-8 4.4391ms
+2026-03-30 10:03:03.220 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:03.221 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.704ms
+2026-03-30 10:03:03.221 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:03.733 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5121/Account/Logout - application/x-www-form-urlencoded 225
+2026-03-30 10:03:03.735 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:03.741 +01:00 [INF] Route matched with {action = "Logout", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:03.742 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:03.744 +01:00 [INF] AuthenticationScheme: Identity.Application signed out.
+2026-03-30 10:03:03.745 +01:00 [INF] AuthenticationScheme: Identity.External signed out.
+2026-03-30 10:03:03.745 +01:00 [INF] AuthenticationScheme: Identity.TwoFactorUserId signed out.
+2026-03-30 10:03:03.745 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.RedirectToActionResult in 2.8756ms.
+2026-03-30 10:03:03.745 +01:00 [INF] Executing RedirectResult, redirecting to /.
+2026-03-30 10:03:03.746 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC) in 4.5963ms
+2026-03-30 10:03:03.746 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:03.746 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5121/Account/Logout - 302 0 null 13.2087ms
+2026-03-30 10:03:03.751 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:03.752 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-30 10:03:03.752 +01:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-03-30 10:03:03.752 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 302 0 null 0.7583ms
+2026-03-30 10:03:03.763 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - null null
+2026-03-30 10:03:03.764 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:03.764 +01:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:03.764 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:03.764 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.0097ms.
+2026-03-30 10:03:03.765 +01:00 [INF] Executing ViewResult, running view Login.
+2026-03-30 10:03:03.766 +01:00 [INF] Executed ViewResult - view Login executed in 1.4255ms.
+2026-03-30 10:03:03.766 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) in 2.1408ms
+2026-03-30 10:03:03.766 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:03.766 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 2.728ms
+2026-03-30 10:03:03.782 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:03.782 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.4653ms
+2026-03-30 10:03:03.782 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:05.880 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5121/Account/Login?returnurl=%2F - application/x-www-form-urlencoded 231
+2026-03-30 10:03:05.881 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:05.881 +01:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CommunityLibraryDesk.MVC.Models.LoginViewModel, System.String) on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:05.882 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:05.883 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2026-03-30 10:03:05.925 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__user_Id_0='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ClaimType", "a"."ClaimValue", "a"."UserId"
+FROM "AspNetUserClaims" AS "a"
+WHERE "a"."UserId" = @__user_Id_0
+2026-03-30 10:03:05.926 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a0"."Name"
+FROM "AspNetUserRoles" AS "a"
+INNER JOIN "AspNetRoles" AS "a0" ON "a"."RoleId" = "a0"."Id"
+WHERE "a"."UserId" = @__userId_0
+2026-03-30 10:03:05.926 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedName_0='?' (Size = 5)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2026-03-30 10:03:05.928 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__role_Id_0='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."ClaimType", "a"."ClaimValue"
+FROM "AspNetRoleClaims" AS "a"
+WHERE "a"."RoleId" = @__role_Id_0
+2026-03-30 10:03:05.928 +01:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2026-03-30 10:03:05.928 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.RedirectResult in 46.5716ms.
+2026-03-30 10:03:05.929 +01:00 [INF] Executing RedirectResult, redirecting to /.
+2026-03-30 10:03:05.929 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) in 47.6226ms
+2026-03-30 10:03:05.929 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:05.929 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5121/Account/Login?returnurl=%2F - 302 0 null 48.6894ms
+2026-03-30 10:03:05.946 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:05.947 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:05.947 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:05.947 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:05.950 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:05.951 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.3635ms.
+2026-03-30 10:03:05.951 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:05.952 +01:00 [INF] Executed ViewResult - view Index executed in 1.3075ms.
+2026-03-30 10:03:05.952 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 5.3997ms
+2026-03-30 10:03:05.958 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:05.958 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 12.2307ms
+2026-03-30 10:03:05.969 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:05.970 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.8622ms
+2026-03-30 10:03:05.970 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:07.102 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:07.102 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:07.102 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:07.103 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:07.104 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:07.104 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.0053ms.
+2026-03-30 10:03:07.104 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:07.105 +01:00 [INF] Executed ViewResult - view Index executed in 0.8573ms.
+2026-03-30 10:03:07.105 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 2.3018ms
+2026-03-30 10:03:07.105 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:07.105 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 3.4252ms
+2026-03-30 10:03:07.107 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:07.107 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.551ms
+2026-03-30 10:03:07.107 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:07.466 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:07.467 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:07.467 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:07.467 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:07.468 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:07.469 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.4765ms.
+2026-03-30 10:03:07.469 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:07.470 +01:00 [INF] Executed ViewResult - view Index executed in 0.8317ms.
+2026-03-30 10:03:07.470 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 2.7807ms
+2026-03-30 10:03:07.470 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:07.470 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 3.8625ms
+2026-03-30 10:03:07.471 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:07.472 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.6781ms
+2026-03-30 10:03:07.472 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:07.889 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:07.890 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:07.890 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:07.890 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:07.891 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:07.891 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.1037ms.
+2026-03-30 10:03:07.892 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:07.892 +01:00 [INF] Executed ViewResult - view Index executed in 0.8ms.
+2026-03-30 10:03:07.892 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 2.4214ms
+2026-03-30 10:03:07.892 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:07.893 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 3.9507ms
+2026-03-30 10:03:07.894 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:07.894 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.5615ms
+2026-03-30 10:03:07.894 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:08.033 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:08.034 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:08.034 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:08.034 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:08.035 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:08.035 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.1312ms.
+2026-03-30 10:03:08.035 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:08.036 +01:00 [INF] Executed ViewResult - view Index executed in 0.8762ms.
+2026-03-30 10:03:08.036 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 2.5232ms
+2026-03-30 10:03:08.036 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:08.036 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 3.5909ms
+2026-03-30 10:03:08.038 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:08.038 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.5018ms
+2026-03-30 10:03:08.038 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:08.165 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:08.165 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:08.165 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:08.165 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:08.166 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:08.166 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.964ms.
+2026-03-30 10:03:08.166 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:08.167 +01:00 [INF] Executed ViewResult - view Index executed in 1.043ms.
+2026-03-30 10:03:08.168 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 2.3981ms
+2026-03-30 10:03:08.168 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:08.168 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 3.0949ms
+2026-03-30 10:03:08.170 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:08.171 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.9717ms
+2026-03-30 10:03:08.173 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:09.419 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5121/Account/Logout - application/x-www-form-urlencoded 225
+2026-03-30 10:03:09.419 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:09.419 +01:00 [INF] Route matched with {action = "Logout", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:09.420 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:09.420 +01:00 [INF] AuthenticationScheme: Identity.Application signed out.
+2026-03-30 10:03:09.420 +01:00 [INF] AuthenticationScheme: Identity.External signed out.
+2026-03-30 10:03:09.420 +01:00 [INF] AuthenticationScheme: Identity.TwoFactorUserId signed out.
+2026-03-30 10:03:09.420 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.RedirectToActionResult in 0.246ms.
+2026-03-30 10:03:09.420 +01:00 [INF] Executing RedirectResult, redirecting to /.
+2026-03-30 10:03:09.420 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC) in 0.6974ms
+2026-03-30 10:03:09.420 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Logout (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:09.420 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5121/Account/Logout - 302 0 null 1.6358ms
+2026-03-30 10:03:09.430 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:09.430 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-30 10:03:09.430 +01:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-03-30 10:03:09.430 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 302 0 null 0.3763ms
+2026-03-30 10:03:09.439 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - null null
+2026-03-30 10:03:09.440 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:09.440 +01:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:09.440 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:09.440 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.0103ms.
+2026-03-30 10:03:09.440 +01:00 [INF] Executing ViewResult, running view Login.
+2026-03-30 10:03:09.442 +01:00 [INF] Executed ViewResult - view Login executed in 1.1999ms.
+2026-03-30 10:03:09.442 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) in 1.7066ms
+2026-03-30 10:03:09.442 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:09.442 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 2.2742ms
+2026-03-30 10:03:09.451 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:09.452 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.5435ms
+2026-03-30 10:03:09.452 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:09.891 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:09.891 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-30 10:03:09.891 +01:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-03-30 10:03:09.891 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 302 0 null 0.4397ms
+2026-03-30 10:03:09.901 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - null null
+2026-03-30 10:03:09.901 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:09.901 +01:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:09.902 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:09.902 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.0095ms.
+2026-03-30 10:03:09.902 +01:00 [INF] Executing ViewResult, running view Login.
+2026-03-30 10:03:09.902 +01:00 [INF] Executed ViewResult - view Login executed in 0.6115ms.
+2026-03-30 10:03:09.902 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) in 1.1851ms
+2026-03-30 10:03:09.902 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:09.903 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 1.677ms
+2026-03-30 10:03:09.904 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:09.905 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.5011ms
+2026-03-30 10:03:09.905 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:09.913 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:09.913 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.3968ms
+2026-03-30 10:03:09.913 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:10.021 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:10.021 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-30 10:03:10.021 +01:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-03-30 10:03:10.021 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 302 0 null 0.4213ms
+2026-03-30 10:03:10.031 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - null null
+2026-03-30 10:03:10.032 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:10.032 +01:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:10.032 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:10.032 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.0129ms.
+2026-03-30 10:03:10.032 +01:00 [INF] Executing ViewResult, running view Login.
+2026-03-30 10:03:10.033 +01:00 [INF] Executed ViewResult - view Login executed in 0.7542ms.
+2026-03-30 10:03:10.033 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) in 1.3158ms
+2026-03-30 10:03:10.033 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:10.033 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 1.8169ms
+2026-03-30 10:03:10.035 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:10.035 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.3346ms
+2026-03-30 10:03:10.035 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:10.043 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:10.044 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.3486ms
+2026-03-30 10:03:10.044 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:10.148 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:10.148 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-30 10:03:10.148 +01:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-03-30 10:03:10.149 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 302 0 null 0.3962ms
+2026-03-30 10:03:10.158 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - null null
+2026-03-30 10:03:10.158 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:10.158 +01:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:10.159 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:10.159 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.0107ms.
+2026-03-30 10:03:10.159 +01:00 [INF] Executing ViewResult, running view Login.
+2026-03-30 10:03:10.160 +01:00 [INF] Executed ViewResult - view Login executed in 0.7608ms.
+2026-03-30 10:03:10.160 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) in 1.354ms
+2026-03-30 10:03:10.160 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:10.160 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 1.9584ms
+2026-03-30 10:03:10.161 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:10.162 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.4934ms
+2026-03-30 10:03:10.162 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:10.170 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:10.170 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.4303ms
+2026-03-30 10:03:10.171 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:12.021 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5121/Account/Login?returnurl=%2F - application/x-www-form-urlencoded 231
+2026-03-30 10:03:12.021 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:12.021 +01:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CommunityLibraryDesk.MVC.Models.LoginViewModel, System.String) on controller FoodInspectionTracker.MVC.Controllers.AccountController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:12.022 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:12.023 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2026-03-30 10:03:12.076 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__user_Id_0='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ClaimType", "a"."ClaimValue", "a"."UserId"
+FROM "AspNetUserClaims" AS "a"
+WHERE "a"."UserId" = @__user_Id_0
+2026-03-30 10:03:12.077 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a0"."Name"
+FROM "AspNetUserRoles" AS "a"
+INNER JOIN "AspNetRoles" AS "a0" ON "a"."RoleId" = "a0"."Id"
+WHERE "a"."UserId" = @__userId_0
+2026-03-30 10:03:12.077 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedName_0='?' (Size = 5)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2026-03-30 10:03:12.078 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__role_Id_0='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."ClaimType", "a"."ClaimValue"
+FROM "AspNetRoleClaims" AS "a"
+WHERE "a"."RoleId" = @__role_Id_0
+2026-03-30 10:03:12.078 +01:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2026-03-30 10:03:12.078 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.RedirectResult in 55.7912ms.
+2026-03-30 10:03:12.078 +01:00 [INF] Executing RedirectResult, redirecting to /.
+2026-03-30 10:03:12.078 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC) in 56.8937ms
+2026-03-30 10:03:12.078 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.AccountController.Login (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:12.079 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5121/Account/Login?returnurl=%2F - 302 0 null 57.646ms
+2026-03-30 10:03:12.083 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:12.083 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:12.083 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:12.083 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:12.084 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:12.085 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.1352ms.
+2026-03-30 10:03:12.085 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:12.086 +01:00 [INF] Executed ViewResult - view Index executed in 0.9311ms.
+2026-03-30 10:03:12.086 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 2.6634ms
+2026-03-30 10:03:12.086 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:12.086 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 3.4571ms
+2026-03-30 10:03:32.398 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/Inspections/Create - null null
+2026-03-30 10:03:32.399 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:32.401 +01:00 [INF] Route matched with {action = "Create", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:32.401 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:32.404 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Premises" AS "p"
+ORDER BY "p"."Name"
+2026-03-30 10:03:32.405 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 4.3867ms.
+2026-03-30 10:03:32.406 +01:00 [INF] Executing ViewResult, running view Create.
+2026-03-30 10:03:32.429 +01:00 [INF] Executed ViewResult - view Create executed in 23.9736ms.
+2026-03-30 10:03:32.429 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC) in 28.7467ms
+2026-03-30 10:03:32.430 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:32.430 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/Inspections/Create - 200 null text/html; charset=utf-8 31.9096ms
+2026-03-30 10:03:32.446 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:32.446 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.5502ms
+2026-03-30 10:03:32.446 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:37.351 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5121/Inspections/Create - application/x-www-form-urlencoded 336
+2026-03-30 10:03:37.356 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:37.364 +01:00 [INF] Route matched with {action = "Create", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(FoodInspectionTracker.Domain.Models.Inspection) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:37.368 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:37.372 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Premises" AS "p"
+2026-03-30 10:03:37.373 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 5.1093ms.
+2026-03-30 10:03:37.373 +01:00 [INF] Executing ViewResult, running view Create.
+2026-03-30 10:03:37.378 +01:00 [INF] Executed ViewResult - view Create executed in 4.9949ms.
+2026-03-30 10:03:37.378 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC) in 13.6805ms
+2026-03-30 10:03:37.378 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:37.378 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5121/Inspections/Create - 200 null text/html; charset=utf-8 26.9986ms
+2026-03-30 10:03:37.390 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:37.391 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.7519ms
+2026-03-30 10:03:37.391 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:03:39.441 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5121/Inspections/Create - application/x-www-form-urlencoded 339
+2026-03-30 10:03:39.442 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:39.442 +01:00 [INF] Route matched with {action = "Create", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(FoodInspectionTracker.Domain.Models.Inspection) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:39.445 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC) - Validation state: "Valid"
+2026-03-30 10:03:39.534 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 3), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Inspections" ("InspectionDate", "Notes", "Outcome", "PremisesId", "Score")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-03-30 10:03:39.548 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.RedirectToActionResult in 102.9034ms.
+2026-03-30 10:03:39.548 +01:00 [INF] Executing RedirectResult, redirecting to /.
+2026-03-30 10:03:39.548 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC) in 104.5401ms
+2026-03-30 10:03:39.548 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Create (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:39.548 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5121/Inspections/Create - 302 0 null 106.9466ms
+2026-03-30 10:03:39.552 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:03:39.552 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:39.552 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:03:39.553 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:03:39.553 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:03:39.554 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.999ms.
+2026-03-30 10:03:39.554 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:03:39.554 +01:00 [INF] Executed ViewResult - view Index executed in 0.6235ms.
+2026-03-30 10:03:39.554 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 1.939ms
+2026-03-30 10:03:39.554 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:03:39.554 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 2.5868ms
+2026-03-30 10:03:39.570 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:03:39.571 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 0.5962ms
+2026-03-30 10:03:39.571 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 10:04:38.754 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/ - null null
+2026-03-30 10:04:38.756 +01:00 [INF] Executing endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:04:38.756 +01:00 [INF] Route matched with {action = "Index", controller = "Inspections"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String) on controller FoodInspectionTracker.MVC.Controllers.InspectionsController (FoodInspectionTracker.MVC).
+2026-03-30 10:04:38.756 +01:00 [INF] Executing action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) - Validation state: "Invalid"
+2026-03-30 10:04:38.759 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "i"."Id", "i"."InspectionDate", "i"."Notes", "i"."Outcome", "i"."PremisesId", "i"."Score", "p"."Id", "p"."Address", "p"."Name", "p"."RiskRating", "p"."Town"
+FROM "Inspections" AS "i"
+INNER JOIN "Premises" AS "p" ON "i"."PremisesId" = "p"."Id"
+ORDER BY "i"."InspectionDate" DESC
+2026-03-30 10:04:38.760 +01:00 [INF] Executed action method FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC), returned result Microsoft.AspNetCore.Mvc.ViewResult in 2.7169ms.
+2026-03-30 10:04:38.761 +01:00 [INF] Executing ViewResult, running view Index.
+2026-03-30 10:04:38.763 +01:00 [INF] Executed ViewResult - view Index executed in 2.0587ms.
+2026-03-30 10:04:38.763 +01:00 [INF] Executed action FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC) in 6.958ms
+2026-03-30 10:04:38.763 +01:00 [INF] Executed endpoint 'FoodInspectionTracker.MVC.Controllers.InspectionsController.Index (FoodInspectionTracker.MVC)'
+2026-03-30 10:04:38.764 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/ - 200 null text/html; charset=utf-8 9.9416ms
+2026-03-30 10:04:38.801 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - null null
+2026-03-30 10:04:38.803 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5121/epita_mvc_01.styles.css - 404 0 null 1.5718ms
+2026-03-30 10:04:38.941 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5121/epita_mvc_01.styles.css, Response status code: 404
+2026-03-30 11:30:41.291 +01:00 [INF] Application is shutting down...

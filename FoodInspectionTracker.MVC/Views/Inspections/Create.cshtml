@@ -1,0 +1,60 @@
+@using FoodInspectionTracker.Domain.Models
+@model FoodInspectionTracker.Domain.Models.Inspection
+
+<div class="container mt-4 mb-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-dark text-white">
+                    <h4 class="mb-0 py-2">Log New Inspection</h4>
+                </div>
+                <div class="card-body p-4 bg-light">
+                    
+                    <form asp-action="Create" method="post">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="PremisesId" class="form-label fw-bold">Select Premises</label>
+                            <select asp-for="PremisesId" class="form-select" asp-items="ViewBag.PremisesId">
+                                <option value="">-- Choose a Premises --</option>
+                            </select>
+                            <span asp-validation-for="PremisesId" class="text-danger small"></span>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label asp-for="InspectionDate" class="form-label fw-bold">Date of Inspection</label>
+                                <input asp-for="InspectionDate" type="date" class="form-control" />
+                                <span asp-validation-for="InspectionDate" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Score" class="form-label fw-bold">Score (0-100)</label>
+                                <input asp-for="Score" type="number" min="0" max="100" class="form-control" placeholder="e.g. 85" />
+                                <span asp-validation-for="Score" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Outcome" class="form-label fw-bold">Outcome</label>
+                            <select asp-for="Outcome" class="form-select" asp-items="Html.GetEnumSelectList<InspectionOutcome>()">
+                            </select>
+                            <span asp-validation-for="Outcome" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Notes" class="form-label fw-bold">Inspection Notes</label>
+                            <textarea asp-for="Notes" class="form-control" rows="4" placeholder="Add any specific details here..."></textarea>
+                            <span asp-validation-for="Notes" class="text-danger small"></span>
+                        </div>
+
+                        <div class="d-flex justify-content-between">
+                            <a asp-action="Index" class="btn btn-outline-secondary">Back to List</a>
+                            <button type="submit" class="btn btn-primary px-4">Save Inspection</button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
