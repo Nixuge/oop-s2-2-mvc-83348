@@ -93,6 +93,7 @@
             <th>Date</th>
             <th>Score</th>
             <th>Outcome</th>
+            <th>Follow-ups</th>
             <th>Actions</th>
         </tr>
     </thead>
@@ -100,7 +101,13 @@
         @foreach (var item in Model.Inspections)
         {
             <tr>
-                <td>@item.Premises?.Name</td>
+                <td>
+                    @item.Premises?.Name
+                    @if (item.FollowUps.Any(f => f.Status == FollowUpStatus.Open && f.DueDate < DateTime.Today))
+                    {
+                        <span class="badge bg-danger ms-1" title="Late Follow-up!">!</span>
+                    }
+                </td>
                 <td>@item.InspectionDate.ToShortDateString()</td>
                 <td>@item.Score</td>
                 <td>
@@ -108,6 +115,7 @@
                         @item.Outcome
                     </span>
                 </td>
+                <td class="text-center">@item.FollowUps.Count</td>
                 <td>
                     <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-info btn-sm">Show Details</a>
                     @if (User.IsInRole("Admin") || User.IsInRole("Inspector"))

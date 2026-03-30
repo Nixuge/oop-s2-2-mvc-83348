@@ -19,6 +19,11 @@
                     <dt class="col-sm-4">Address</dt>
                     <dd class="col-sm-8">@Model.Premises?.Address, @Model.Premises?.Town</dd>
 
+                    <dt class="col-sm-4">Risk Rating</dt>
+                    <dd class="col-sm-8">
+                        <span class="badge bg-info text-dark">@Model.Premises?.RiskRating</span>
+                    </dd>
+
                     <dt class="col-sm-4">Date</dt>
                     <dd class="col-sm-8">@Model.InspectionDate.ToLongDateString()</dd>
 

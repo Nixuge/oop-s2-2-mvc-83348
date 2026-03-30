@@ -63,7 +63,10 @@ public class InspectionsController : Controller
             inspectionsQuery = inspectionsQuery.Where(i => i.Outcome == parsedOutcome);
         }
 
-        model.Inspections = await inspectionsQuery.OrderByDescending(i => i.InspectionDate).ToListAsync();
+        model.Inspections = await inspectionsQuery
+            .Include(i => i.FollowUps)
+            .OrderByDescending(i => i.InspectionDate)
+            .ToListAsync();
 
         return View(model);
     }
@@ -80,6 +83,9 @@ public class InspectionsController : Controller
 
         return View(inspection);
     }
+
+    [AllowAnonymous]
+    public IActionResult ThrowError() => throw new Exception("Test crash error msg.");
     
     [Authorize(Roles = "Admin,Inspector")]
     public async Task<IActionResult> Create() {
