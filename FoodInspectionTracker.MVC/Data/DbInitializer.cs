@@ -33,10 +33,11 @@ public static class DbInitializer
         }
 
         if (!db.Premises.Any()) {
+            var towns = new[] { "Springfield", "Shelbyville", "Ogdenville" };
             var premisesFaker = new Faker<Premises>()
                 .RuleFor(p => p.Name, f => f.Company.CompanyName())
                 .RuleFor(p => p.Address, f => f.Address.StreetAddress())
-                .RuleFor(p => p.Town, f => f.Address.City())
+                .RuleFor(p => p.Town, f => f.PickRandom(towns))
                 .RuleFor(p => p.RiskRating, f => f.PickRandom<RiskRating>());
 
             db.Premises.AddRange(premisesFaker.Generate(12));

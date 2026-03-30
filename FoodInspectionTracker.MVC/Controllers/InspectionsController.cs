@@ -12,8 +12,13 @@ using Microsoft.EntityFrameworkCore;
 public class InspectionsController : Controller
 {
     private readonly AppDbContext _db;
+    private readonly ILogger<InspectionsController> _logger;
 
-    public InspectionsController(AppDbContext db) => _db = db;
+    public InspectionsController(AppDbContext db, ILogger<InspectionsController> logger)
+    {
+        _db = db;
+        _logger = logger;
+    }
 
     public async Task<IActionResult> Index(string searchString, string outcomeFilter) {
         IQueryable<Inspection> query = _db.Inspections.Include(i => i.Premises);
@@ -50,6 +55,8 @@ public class InspectionsController : Controller
         if (ModelState.IsValid) {
             _db.Inspections.Add(inspection);
             await _db.SaveChangesAsync();
+            _logger.LogInformation("Inspection created. PremisesId: {PremisesId}, InspectionId: {InspectionId}", 
+                inspection.PremisesId, inspection.Id);
             return RedirectToAction(nameof(Index));
         }
         
@@ -78,7 +85,11 @@ public class InspectionsController : Controller
             try {
                 _db.Update(inspection);
                 await _db.SaveChangesAsync();
-            } catch (DbUpdateException) { } 
+                _logger.LogInformation("Inspection updated. PremisesId: {PremisesId}, InspectionId: {InspectionId}", 
+                    inspection.PremisesId, inspection.Id);
+            } catch (DbUpdateException ex) {
+                _logger.LogError(ex, "Error updating inspection {InspectionId}", id);
+            } 
 
             return RedirectToAction(nameof(Index));
         }

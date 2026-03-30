@@ -11,8 +11,13 @@ using Microsoft.EntityFrameworkCore;
 public class FollowUpsController : Controller
 {
     private readonly AppDbContext _db;
+    private readonly ILogger<FollowUpsController> _logger;
 
-    public FollowUpsController(AppDbContext db) => _db = db;
+    public FollowUpsController(AppDbContext db, ILogger<FollowUpsController> logger)
+    {
+        _db = db;
+        _logger = logger;
+    }
 
     public async Task<IActionResult> Index(string statusFilter) {
         
@@ -48,8 +53,16 @@ public class FollowUpsController : Controller
     [Authorize(Roles = "Admin,Inspector")]
     public async Task<IActionResult> Create(FollowUp followUp) {
         if (ModelState.IsValid) {
+            var inspection = await _db.Inspections.FindAsync(followUp.InspectionId);
+            if (inspection != null && followUp.DueDate < inspection.InspectionDate) {
+                _logger.LogWarning("FollowUp due date {DueDate} is before inspection date {InspectionDate} for InspectionId {InspectionId}", 
+                    followUp.DueDate, inspection.InspectionDate, followUp.InspectionId);
+            }
+
             _db.FollowUps.Add(followUp);
             await _db.SaveChangesAsync();
+            _logger.LogInformation("FollowUp created. InspectionId: {InspectionId}, FollowUpId: {FollowUpId}", 
+                followUp.InspectionId, followUp.Id);
             return RedirectToAction(nameof(Index));
         }
         
@@ -78,6 +91,12 @@ public class FollowUpsController : Controller
 
         if (ModelState.IsValid) {
             try {
+                var inspection = await _db.Inspections.FindAsync(followUp.InspectionId);
+                if (inspection != null && followUp.DueDate < inspection.InspectionDate) {
+                    _logger.LogWarning("FollowUp due date {DueDate} is before inspection date {InspectionDate} for InspectionId {InspectionId}", 
+                        followUp.DueDate, inspection.InspectionDate, followUp.InspectionId);
+                }
+
                 if (followUp.Status == FollowUpStatus.Closed && followUp.ClosedDate == null) {
                     followUp.ClosedDate = DateTime.Today;
                 } else if (followUp.Status == FollowUpStatus.Open) {
@@ -86,7 +105,11 @@ public class FollowUpsController : Controller
 
                 _db.Update(followUp);
                 await _db.SaveChangesAsync();
-            } catch (DbUpdateException) { }
+                _logger.LogInformation("FollowUp updated. InspectionId: {InspectionId}, FollowUpId: {FollowUpId}", 
+                    followUp.InspectionId, followUp.Id);
+            } catch (DbUpdateException ex) {
+                _logger.LogError(ex, "Error updating follow-up {FollowUpId}", id);
+            }
 
             return RedirectToAction(nameof(Index));
         }
