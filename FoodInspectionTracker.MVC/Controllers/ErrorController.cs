@@ -17,10 +17,9 @@ public class ErrorController : Controller {
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
     public IActionResult Error()
     {
-        // Use the base interface so we can assign either type
+        // Weird shit to get the trace/message because otherwise it doesnt always work idk why
         IExceptionHandlerFeature? feature = HttpContext.Features.Get<IExceptionHandlerPathFeature>();
-        if (feature == null) 
-        {
+        if (feature == null) {
             feature = HttpContext.Features.Get<IExceptionHandlerFeature>();
         }
 

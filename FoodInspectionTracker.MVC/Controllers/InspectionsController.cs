@@ -21,11 +21,9 @@ public class InspectionsController : Controller
     }
 
     public async Task<IActionResult> Index(string? searchString, string? outcomeFilter, string? townFilter, RiskRating? riskRatingFilter) {
-        // Base queries
         var inspectionsQuery = _db.Inspections.Include(i => i.Premises).AsQueryable();
         var followUpsQuery = _db.FollowUps.Include(f => f.Inspection).ThenInclude(i => i.Premises).AsQueryable();
 
-        // Apply shared filters (Town and RiskRating)
         if (!string.IsNullOrEmpty(townFilter))
         {
             inspectionsQuery = inspectionsQuery.Where(i => i.Premises!.Town == townFilter);
@@ -38,7 +36,6 @@ public class InspectionsController : Controller
             followUpsQuery = followUpsQuery.Where(f => f.Inspection!.Premises!.RiskRating == riskRatingFilter.Value);
         }
 
-        // Stats calculation (before list-only filters)
         var now = DateTime.Now;
         var startOfMonth = new DateTime(now.Year, now.Month, 1);
 
@@ -54,7 +51,6 @@ public class InspectionsController : Controller
             RiskRatingFilter = riskRatingFilter
         };
 
-        // Apply list-only filters
         if (!string.IsNullOrEmpty(searchString)) {
             inspectionsQuery = inspectionsQuery.Where(i => i.Premises!.Name.Contains(searchString) || i.Notes.Contains(searchString));
         }
